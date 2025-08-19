@@ -1,0 +1,10 @@
+{
+  "name": "stm-only-demo",
+  "version": "1.0.0",
+  "description": "LangGraph project with only short-term memory",
+  "entrypoint": "graph:app",
+  "dependencies": "requirements.txt",
+  "env": {
+    "OPENAI_API_KEY": "@env.OPENAI_API_KEY"
+  }
+}
